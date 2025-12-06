@@ -1,0 +1,362 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS Variables for Apple-inspired design system */
+:root {
+  /* Primary Colors - Apple Blue */
+  --primary-color: #0071E3;
+  --primary-hover: #0077ED;
+  --primary-light: #E3F2FD;
+  --primary-dark: #0051A2;
+  
+  /* Secondary Colors */
+  --secondary-color: #5856D6;
+  --secondary-hover: #6B6BE8;
+  
+  /* Status Colors */
+  --success-color: #34C759;
+  --success-hover: #30D158;
+  --warning-color: #FF9500;
+  --warning-hover: #FF9F0A;
+  --error-color: #FF3B30;
+  --error-hover: #FF453A;
+  
+  /* Background Colors - Apple's clean aesthetic */
+  --background-primary: #FFFFFF;
+  --background-secondary: #F5F5F7;
+  --background-tertiary: #E8E8ED;
+  --background-card: #FFFFFF;
+  --background-input: #F5F5F7;
+  
+  /* Text Colors */
+  --text-primary: #1D1D1F;
+  --text-secondary: #424245;
+  --text-tertiary: #86868B;
+  --text-quaternary: #C7C7CC;
+  
+  /* Border Colors */
+  --border-color: #D2D2D7;
+  --border-focus: #0071E3;
+  --border-light: #E5E5E7;
+  
+  /* Shadow System */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --shadow-xl: 0 16px 64px rgba(0, 0, 0, 0.16);
+  
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+}
+
+/* Base styles */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', sans-serif;
+  background-color: var(--background-secondary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
+}
+
+/* Modern Form Components */
+@layer components {
+  .form-container {
+    @apply max-w-4xl mx-auto p-8;
+    background: var(--background-card);
+    box-shadow: var(--shadow-lg);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--border-light);
+  }
+
+  .form-header {
+    @apply text-center mb-12;
+  }
+
+  .form-title {
+    @apply text-4xl font-bold mb-4;
+    color: var(--text-primary);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+
+  .form-subtitle {
+    @apply text-lg;
+    color: var(--text-secondary);
+    font-weight: 500;
+  }
+
+  .form-section {
+    @apply mb-12;
+  }
+
+  .form-section-title {
+    @apply text-2xl font-semibold mb-6 pb-3;
+    color: var(--text-primary);
+    border-bottom: 2px solid var(--border-light);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .form-field {
+    @apply mb-8;
+  }
+
+  .form-label {
+    @apply block text-sm font-semibold mb-3;
+    color: var(--text-secondary);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    font-size: 12px;
+  }
+
+  .form-input {
+    @apply w-full px-4 py-4 border-2 rounded-2xl text-base placeholder-gray-400;
+    @apply focus:outline-none focus:ring-4 focus:ring-blue-500/20 focus:border-transparent;
+    @apply transition-all duration-300 ease-out;
+    background: var(--background-input);
+    border-color: var(--border-color);
+    border-radius: var(--radius-lg);
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 500;
+  }
+
+  .form-input:focus {
+    border-color: var(--border-focus);
+    background: var(--background-primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .form-input.error {
+    border-color: var(--error-color);
+    box-shadow: 0 0 0 4px rgba(255, 59, 48, 0.1);
+  }
+
+  .form-select {
+    @apply w-full px-4 py-4 border-2 rounded-2xl text-base;
+    @apply focus:outline-none focus:ring-4 focus:ring-blue-500/20 focus:border-transparent;
+    @apply transition-all duration-300 ease-out;
+    background: var(--background-input);
+    border-color: var(--border-color);
+    border-radius: var(--radius-lg);
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 500;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+    background-position: right 16px center;
+    background-repeat: no-repeat;
+    background-size: 20px;
+    padding-right: 48px;
+  }
+
+  .form-select:focus {
+    border-color: var(--border-focus);
+    background: var(--background-primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .form-textarea {
+    @apply w-full px-4 py-4 border-2 rounded-2xl text-base placeholder-gray-400 resize-none;
+    @apply focus:outline-none focus:ring-4 focus:ring-blue-500/20 focus:border-transparent;
+    @apply transition-all duration-300 ease-out;
+    background: var(--background-input);
+    border-color: var(--border-color);
+    border-radius: var(--radius-lg);
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: 500;
+    min-height: 120px;
+  }
+
+  .form-textarea:focus {
+    border-color: var(--border-focus);
+    background: var(--background-primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .form-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-8;
+  }
+
+  .form-grid-full {
+    @apply col-span-1 md:col-span-2;
+  }
+
+  .btn-primary {
+    @apply px-8 py-4 text-white font-semibold rounded-2xl text-base;
+    @apply focus:outline-none focus:ring-4 focus:ring-blue-500/30 focus:ring-offset-2;
+    @apply transition-all duration-300 ease-out transform hover:scale-105;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+    box-shadow: var(--shadow-md);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    min-height: 56px;
+  }
+
+  .btn-primary:hover {
+    background: linear-gradient(135deg, var(--primary-hover) 0%, var(--primary-dark) 100%);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-3px) scale(1.02);
+  }
+
+  .btn-primary:active {
+    transform: translateY(-1px) scale(1.01);
+  }
+
+  .btn-secondary {
+    @apply px-8 py-4 font-semibold rounded-2xl text-base border-2;
+    @apply focus:outline-none focus:ring-4 focus:ring-gray-500/20 focus:ring-offset-2;
+    @apply transition-all duration-300 ease-out;
+    background: var(--background-primary);
+    color: var(--text-secondary);
+    border-color: var(--border-color);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    min-height: 56px;
+  }
+
+  .btn-secondary:hover {
+    background: var(--background-secondary);
+    border-color: var(--border-focus);
+    color: var(--text-primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .card {
+    @apply bg-white rounded-3xl shadow-lg border border-gray-100 p-8;
+    background: var(--background-card);
+    box-shadow: var(--shadow-lg);
+    border-radius: var(--radius-xl);
+    border-color: var(--border-light);
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 ease-out hover:shadow-xl hover:-translate-y-2;
+  }
+
+  .section-title {
+    @apply text-4xl font-bold mb-8;
+    color: var(--text-primary);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+
+  .section-subtitle {
+    @apply text-xl mb-12;
+    color: var(--text-secondary);
+    font-weight: 500;
+    line-height: 1.6;
+  }
+
+  .error-message {
+    @apply mt-3 text-sm font-medium;
+    color: var(--error-color);
+    font-weight: 500;
+  }
+
+  .success-message {
+    @apply mt-3 text-sm font-medium;
+    color: var(--success-color);
+    font-weight: 500;
+  }
+
+  .help-text {
+    @apply mt-2 text-sm;
+    color: var(--text-tertiary);
+    font-weight: 400;
+  }
+
+  /* Loading states */
+  .loading {
+    @apply opacity-50 pointer-events-none;
+  }
+
+  .loading-spinner {
+    @apply inline-block w-5 h-5 border-2 border-gray-300 border-t-blue-600 rounded-full animate-spin;
+  }
+
+  /* Form validation styles */
+  .form-input.valid {
+    border-color: var(--success-color);
+    background: rgba(52, 199, 89, 0.05);
+  }
+
+  .form-input.invalid {
+    border-color: var(--error-color);
+    background: rgba(255, 59, 48, 0.05);
+  }
+
+  /* Progress indicator */
+  .form-progress {
+    @apply w-full bg-gray-200 rounded-full h-2 mb-8;
+    background: var(--background-tertiary);
+  }
+
+  .form-progress-bar {
+    @apply bg-blue-600 h-2 rounded-full transition-all duration-500 ease-out;
+    background: linear-gradient(90deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus visible for better accessibility */
+*:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+}
+
+/* Selection styles */
+::selection {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+/* Smooth transitions for all elements */
+* {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
