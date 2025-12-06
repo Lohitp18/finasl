@@ -29,7 +29,7 @@ const Footer: React.FC = () => {
               </div>
             </div>
             <p className="text-gray-300 leading-relaxed text-sm">
-              ಅಲ್ವಾಸ್ ಪ್ರಗತಿ 2025 ವಿದ್ಯಾರ್ಥಿಗಳು ಹಾಗೂ ಉದ್ಯೋಗಾರ್ತಿಗಳನ್ನು ವಿವಿಧ ಕ್ಷೇತ್ರಗಳ ಪ್ರಮುಖ ಕಂಪನಿಗಳೊಂದಿಗೆ
+              ಆಳ್ವಾಸ್ ಪ್ರಗತಿ 2025 ವಿದ್ಯಾರ್ಥಿಗಳು ಹಾಗೂ ಉದ್ಯೋಗಾರ್ತಿಗಳನ್ನು ವಿವಿಧ ಕ್ಷೇತ್ರಗಳ ಪ್ರಮುಖ ಕಂಪನಿಗಳೊಂದಿಗೆ
               ಸಂಪರ್ಕಿಸುವ ವೇದಿಕೆಯಾಗಿದೆ. ಇತ್ತೀಚಿನ ಅಧಿಸೂಚನೆಗಳು ಮತ್ತು ಉದ್ಯೋಗಾವಕಾಶಗಳ ಕುರಿತು ನೇರ ನವೀಕರಣ ಪಡೆಯಿರಿ.
             </p>
           </div>
@@ -64,7 +64,7 @@ const Footer: React.FC = () => {
               <div className="flex items-start space-x-3">
                 <MapPin className="w-5 h-5 text-blue-400 mt-0.5 flex-shrink-0" />
                 <p className="text-gray-300 text-sm leading-relaxed">
-                  ಅಲ್ವಾಸ್ ಎಜುಕೇಶನ್ ಫೌಂಡೇಶನ್, ಮೂಡಬಿದ್ರೆ, ಕರ್ನಾಟಕ
+                  ಆಳ್ವಾಸ್ ಎಜುಕೇಶನ್ ಫೌಂಡೇಶನ್, ಮೂಡಬಿದ್ರೆ, ಕರ್ನಾಟಕ
                 </p>
               </div>
               <div className="flex items-center space-x-3">
