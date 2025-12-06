@@ -14,7 +14,7 @@ const Header: React.FC = () => {
     { name: 'ವಿದ್ಯಾರ್ಥಿ ನೋಂದಣಿ', path: '/student-registration' },
     { name: 'ಕಂಪನಿ ನೋಂದಣಿ', path: '/company-requirements' },
     { name: 'ಸಂಪರ್ಕಿಸಿ', path: '/contact' },
-    { name: 'ನಿರ್ವಾಹಕ', path: '/admin-dashboard' },
+    // { name: 'ನಿರ್ವಾಹಕ', path: '/admin-dashboard' },
   ];
 
   return (

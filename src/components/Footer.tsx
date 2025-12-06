@@ -7,9 +7,12 @@ const Footer: React.FC = () => {
     <footer className="bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-gray-100 pt-16 pb-8 relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute inset-0" style={{
-          backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
-        }}></div>
+        <div
+          className="absolute inset-0"
+          style={{
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+          }}
+        ></div>
       </div>
 
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 relative z-10">
@@ -21,30 +24,30 @@ const Footer: React.FC = () => {
                 <span className="text-white font-bold text-lg">U</span>
               </div>
               <div>
-                <h3 className="text-xl font-bold text-white">Udyoga Mela</h3>
+                <h3 className="text-xl font-bold text-white">ಉದ್ಯೋಗ ಮೇಳ</h3>
                 <p className="text-blue-400 text-sm font-medium">2025</p>
               </div>
             </div>
             <p className="text-gray-300 leading-relaxed text-sm">
-              Alva's Pragati 2025 connects students and professionals with top companies across sectors. 
-              Stay updated with latest notifications and career opportunities.
+              ಅಲ್ವಾಸ್ ಪ್ರಗತಿ 2025 ವಿದ್ಯಾರ್ಥಿಗಳು ಹಾಗೂ ಉದ್ಯೋಗಾರ್ತಿಗಳನ್ನು ವಿವಿಧ ಕ್ಷೇತ್ರಗಳ ಪ್ರಮುಖ ಕಂಪನಿಗಳೊಂದಿಗೆ
+              ಸಂಪರ್ಕಿಸುವ ವೇದಿಕೆಯಾಗಿದೆ. ಇತ್ತೀಚಿನ ಅಧಿಸೂಚನೆಗಳು ಮತ್ತು ಉದ್ಯೋಗಾವಕಾಶಗಳ ಕುರಿತು ನೇರ ನವೀಕರಣ ಪಡೆಯಿರಿ.
             </p>
           </div>
 
           {/* Quick Links */}
           <div className="space-y-4">
-            <h3 className="text-lg font-semibold text-white mb-6">Quick Links</h3>
+            <h3 className="text-lg font-semibold text-white mb-6">ತ್ವರಿತ ಲಿಂಕ್‌ಗಳು</h3>
             <ul className="space-y-3">
               {[
-                { name: 'Home', path: '/' },
-                { name: 'About', path: '/about' },
-                { name: 'Student Registration', path: '/student-registration' },
-                { name: 'Company Registration', path: '/company-requirements' },
-                { name: 'Contact Us', path: '/contact' }
+                { name: 'ಮುಖಪುಟ', path: '/' },
+                { name: 'ನಮ್ಮ ಬಗ್ಗೆ', path: '/about' },
+                { name: 'ವಿದ್ಯಾರ್ಥಿ ನೋಂದಣಿ', path: '/student-registration' },
+                { name: 'ಕಂಪನಿ ನೋಂದಣಿ', path: '/company-requirements' },
+                { name: 'ಸಂಪರ್ಕಿಸಿ', path: '/contact' }
               ].map((link) => (
                 <li key={link.path}>
-                  <Link 
-                    to={link.path} 
+                  <Link
+                    to={link.path}
                     className="text-gray-300 hover:text-blue-400 transition-all duration-300 hover:translate-x-1 inline-block text-sm"
                   >
                     {link.name}
@@ -56,12 +59,12 @@ const Footer: React.FC = () => {
 
           {/* Contact Info */}
           <div className="space-y-4">
-            <h3 className="text-lg font-semibold text-white mb-6">Contact</h3>
+            <h3 className="text-lg font-semibold text-white mb-6">ಸಂಪರ್ಕ</h3>
             <div className="space-y-3">
               <div className="flex items-start space-x-3">
                 <MapPin className="w-5 h-5 text-blue-400 mt-0.5 flex-shrink-0" />
                 <p className="text-gray-300 text-sm leading-relaxed">
-                  Alva's Education Foundation, Moodbidri, Karnataka
+                  ಅಲ್ವಾಸ್ ಎಜುಕೇಶನ್ ಫೌಂಡೇಶನ್, ಮೂಡಬಿದ್ರೆ, ಕರ್ನಾಟಕ
                 </p>
               </div>
               <div className="flex items-center space-x-3">
@@ -80,38 +83,29 @@ const Footer: React.FC = () => {
           </div>
 
           {/* Social Media */}
-          <div className="space-y-4">
-            <h3 className="text-lg font-semibold text-white mb-6">Follow Us</h3>
-            <div className="flex space-x-4">
-              {[
-                { icon: Facebook, href: 'https://facebook.com', color: 'hover:text-blue-400' },
-                { icon: Twitter, href: 'https://twitter.com', color: 'hover:text-blue-300' },
-                { icon: Linkedin, href: 'https://linkedin.com', color: 'hover:text-blue-500' },
-                { icon: Instagram, href: 'https://instagram.com', color: 'hover:text-pink-400' }
-              ].map((social) => (
-                <a 
-                  key={social.href}
-                  href={social.href} 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className={`w-12 h-12 bg-gray-800 hover:bg-gray-700 rounded-2xl flex items-center justify-center transition-all duration-300 ${social.color} hover:scale-110 hover:shadow-lg`}
-                >
-                  <social.icon className="w-5 h-5" />
-                </a>
-              ))}
-            </div>
-          </div>
+         <div className="w-full h-72 rounded-xl overflow-hidden shadow-lg border border-gray-300">
+  <iframe
+    title="map"
+    width="100%"
+    height="100%"
+    style={{ border: 0 }}
+    loading="lazy"
+    referrerPolicy="no-referrer-when-downgrade"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3918.69776695524!2d75.006!3d13.066!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbf3f12fe1b0!2sAlva's%20College!5e0!3m2!1sen!2sin!4v000000"
+  ></iframe>
+</div>
+
         </div>
 
         {/* Bottom Section */}
         <div className="border-t border-gray-700 mt-16 pt-8 text-center">
           <p className="text-gray-400 text-sm">
-            &copy; {new Date().getFullYear()} Alva's Pragati 2025. All rights reserved.
+            © {new Date().getFullYear()} ಅಲ್ವಾಸ್ ಪ್ರಗತಿ 2025. ಎಲ್ಲಾ ಹಕ್ಕುಗಳು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.
           </p>
           <div className="flex justify-center space-x-6 mt-4 text-xs text-gray-500">
-            <a href="#" className="hover:text-gray-300 transition-colors duration-300">Privacy Policy</a>
-            <a href="#" className="hover:text-gray-300 transition-colors duration-300">Terms of Service</a>
-            <a href="#" className="hover:text-gray-300 transition-colors duration-300">Cookie Policy</a>
+            <a href="#" className="hover:text-gray-300 transition-colors duration-300">ಗೌಪ್ಯತಾ ನೀತಿ</a>
+            <a href="#" className="hover:text-gray-300 transition-colors duration-300">ಸೇವಾ ನಿಯಮಗಳು</a>
+            <a href="#" className="hover:text-gray-300 transition-colors duration-300">ಕುಕೀ ನೀತಿ</a>
           </div>
         </div>
       </div>

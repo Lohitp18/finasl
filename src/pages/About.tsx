@@ -105,44 +105,32 @@ function App() {
 </div>
 
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-            <div className="bg-white p-8 rounded-lg shadow-md">
-              <div className="text-3xl font-bold text-primary-600 mb-2">2018</div>
-              <div className="text-gray-600">Year Founded</div>
-            </div>
-            <div className="bg-white p-8 rounded-lg shadow-md">
-              <div className="text-3xl font-bold text-success-600 mb-2">500+</div>
-              <div className="text-gray-600">Partner Companies</div>
-            </div>
-            <div className="bg-white p-8 rounded-lg shadow-md">
-              <div className="text-3xl font-bold text-warning-600 mb-2">25K+</div>
-              <div className="text-gray-600">Successful Placements</div>
-            </div>
-          </div>
+          
         </div>
       </section>
 
       {/* Past Events */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
-              Past Events
-            </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Take a look at our successful past events that have shaped countless careers
-            </p>
-          </div>
-          
-          <div className="max-w-4xl mx-auto">
-            <ImageSlider 
-              images={pastEventsImages} 
-              autoPlay={true}
-              interval={3000}
-              className="h-80 lg:h-96"
-            />
-          </div>
-        </div>
+  <div className="text-center mb-12">
+    <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
+      ಹಳೆಯ ಕಾರ್ಯಕ್ರಮಗಳು
+    </h2>
+    <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+      ಅನೇಕ ವಿದ್ಯಾರ್ಥಿಗಳ ಮತ್ತು ಉದ್ಯೋಗಾರ್ಥಿಗಳ ವೃತ್ತಿಜೀವನವನ್ನು ರೂಪಿಸಿದ ನಮ್ಮ ಹಿಂದಿನ ಯಶಸ್ವಿ ಕಾರ್ಯಕ್ರಮಗಳನ್ನು ಇಲ್ಲಿ ನೋಡಿ.
+    </p>
+  </div>
+  
+  <div className="max-w-4xl mx-auto">
+    <ImageSlider 
+      images={pastEventsImages} 
+      autoPlay={true}
+      interval={3000}
+      className="h-80 lg:h-96"
+    />
+  </div>
+</div>
+
       </section>
     </div>
   );
